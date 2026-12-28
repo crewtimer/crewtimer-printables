@@ -7,38 +7,12 @@ Each part includes an STL file ready for slicing and the Autodesk Fusion source
 
 ## Parts
 
-| Part | Description | Print | Source |
-| --- | --- | --- | --- |
-| Aida right angle bracket | U-shaped Arca mounting bracket for an Aida camera | [STL](camera/AidaRightAngleArcaU.stl) | [Fusion](camera/AidaRightAngleArcaU.f3d) |
-| Aida rain shield | Two-piece rain shield that fits the U bracket | [STL](camera/AidaRainCoverUBracket.stl) | [Fusion](camera/AidaRainCoverUBracket.f3z) |
-
-STL dimensions are in millimeters.
-
-## Aida right angle bracket
-
-The following slicer settings are recommended for stiffness and strength:
-
-| Setting | Value |
+| Folder | Contents |
 | --- | --- |
-| Perimeters (walls) | 5 |
-| Top and bottom solid layers | 10 |
-| Top and bottom minimum shell thickness | 2 mm |
-| Infill | 50%, Gyroid |
+| [camera](camera/README.md) | Right angle Arca-compatible U bracket, rain shield, and 67 mm polarizing filter receiver for the AIDA UHD-NDI3-X30 camera |
 
-## Aida rain shield
-
-The rain shield is printed as two pieces.
-
-- **Slicer settings:** defaults are fine. Use variable layer height if your slicer
-  supports it.
-- **Hardware:** the two pieces are held together with #2 x 1/4" screws
-  (McMaster-Carr [99512A153](https://www.mcmaster.com/99512A153/)).
-
-> [!NOTE]
-> The rain shield STL contains three bodies in their assembled positions: the two
-> shield pieces plus the U bracket for reference. Split the model into separate
-> objects in your slicer, delete the bracket, and orient each shield piece for
-> printing. Print the bracket from its own STL using the stronger settings above.
+See the README in each folder for images, recommended slicer settings, and
+required hardware.
 
 ## License
 

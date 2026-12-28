@@ -2,3 +2,5 @@
 *.stl binary
 *.f3d binary
 *.f3z binary
+*.png binary
+*.jpg binary
