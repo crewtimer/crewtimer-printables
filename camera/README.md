@@ -47,7 +47,7 @@ Hardware:
 The rain shield is printed as two pieces.
 
 - **Slicer settings:** defaults are fine. Use variable layer height if your slicer
-  supports it.
+  supports it.  If your printer supports multi material the logo elements can be printed in a different color.  If you delete the elements then the logo will be printed as a 0.35mm deep embossment.
 - **Hardware:** the two pieces are held together with #2 x 1/4" screws
   (McMaster-Carr [99512A153](https://www.mcmaster.com/99512A153/)).
   The assembled shield attaches to the U bracket with 1/4-20 screws.
@@ -69,3 +69,7 @@ To mount it:
 1. Remove the four existing corner screws from the front of the camera.
 2. Place the threaded ring on the front of the camera.
 3. Secure the ring with the same four screws.
+
+## Vertical Timing Guide
+
+The rain shield supports screwing in a 1/4-20 timing guide for manual timers stationed behind the camera.  A DIY solution is to take an aluminum arrow and expoxy a 1/4-20 stud into the end.
